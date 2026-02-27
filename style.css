@@ -1,0 +1,140 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.tete{
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 620px;
+    width: 90%;
+    margin: 35px auto;
+    background-image: url("meuble.webp");
+    background-position: center;
+    background-size: cover;
+    padding-bottom: 60px;
+}
+.bas{
+    width: 75%;
+    margin: 0 auto;
+    display: flex;
+    gap: 150px;
+}
+.bas_1{
+    color: white;
+    font-size: 45px;
+    width: 50%;
+}
+.bas_1 span{
+    color: rgb(169, 136, 105);
+}
+.bas_2{
+    color: white;
+    font-size: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+.bas_2 a{
+    background-color: white;
+    color: black;
+    text-decoration: none;
+    padding: 10px;
+    width: 70%;
+    text-align: center;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+.haut{
+    box-shadow: 0px 0px 4px black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 15px;
+    width: 75%;
+    margin: 0px auto;
+    border-radius: 30px;
+    background-color: white;
+    position: relative;
+    bottom: 35px;
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none; 
+}
+nav ul li a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+
+}
+nav ul li a:hover{
+    color: rgb(169, 136, 105);
+    text-decoration: underline;
+}
+.comp{
+    font-size: 35px;
+    font-weight: bold;
+}
+.comp span{
+    color: rgb(169, 136, 105);
+
+}
+.lien{
+    color: white;
+    background-color: rgb(169, 136, 105);
+    text-decoration: none;
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 8px;
+}
+.image_a{
+    display: flex;
+    margin-left: 300px;
+}
+.img_2{
+    margin-left: 20px;
+}
+.titre{
+    margin-top: 70px;
+    margin-left: 300px;
+    font-weight: bold;
+}
+.simp{
+    color: rgb(169, 136, 105);
+}
+.img_3{
+    margin-left: 300px;
+    margin-top: 20px;
+}
+.titre_1{
+    margin-top: 70px;
+    margin-left: 300px;
+    font-weight: bold;
+}
+.choo{
+    color: rgb(169, 136, 105);
+}
+.hyt{
+    display: flex;
+    margin-left: 300px;
+    margin-top: 20px;
+}
+.loi{
+   margin-left: 20px; 
+}
+.solo{
+   margin-left: 300px;
+   margin-top: 10px; 
+}
+
+.groupe{
+    display: flex;
+}
+.groupe_2{
+    margin-top: 20px;
+    margin-left: 10px;
+}
